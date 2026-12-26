@@ -1,0 +1,169 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000301",
+    "title": "Yellow leaves on tomato plant",
+    "inserted_at": "2025-06-08T21:04:00.000000+08:00",
+    "updated_at": "2025-06-08T21:09:00.000000+08:00",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "children": [
+          "1"
+        ],
+        "message": null
+      },
+      "1": {
+        "id": "1",
+        "parent": "root",
+        "children": [
+          "2",
+          "3"
+        ],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-08T21:04:00.000000+08:00",
+          "fragments": [
+            {
+              "type": "REQUEST",
+              "content": "The lower leaves on my tomato plant are turning yellow. It's in a pot on the balcony."
+            }
+          ]
+        }
+      },
+      "2": {
+        "id": "2",
+        "parent": "1",
+        "children": [],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-08T21:04:20.000000+08:00",
+          "fragments": [
+            {
+              "type": "RESPONSE",
+              "content": "It might be a fungus."
+            }
+          ]
+        }
+      },
+      "3": {
+        "id": "3",
+        "parent": "1",
+        "children": [
+          "4"
+        ],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-08T21:05:00.000000+08:00",
+          "fragments": [
+            {
+              "type": "THINK",
+              "content": "Lower leaves first, in a pot: likely nitrogen or watering."
+            },
+            {
+              "type": "RESPONSE",
+              "content": "Yellowing that starts at the bottom of a potted tomato is usually a nitrogen shortage or uneven watering. Water deeply when the top 2 to 3 cm of soil is dry, feed a tomato fertiliser every two weeks, and remove the yellow leaves."
+            }
+          ]
+        }
+      },
+      "4": {
+        "id": "4",
+        "parent": "3",
+        "children": [
+          "5"
+        ],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-08T21:08:00.000000+08:00",
+          "fragments": [
+            {
+              "type": "REQUEST",
+              "content": "Should I move it out of the afternoon sun?"
+            }
+          ]
+        }
+      },
+      "5": {
+        "id": "5",
+        "parent": "4",
+        "children": [],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-08T21:08:30.000000+08:00",
+          "fragments": [
+            {
+              "type": "RESPONSE",
+              "content": "No. Tomatoes want 6 to 8 hours of sun. Just water it more often in heat waves."
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000302",
+    "title": "BM25 explained simply",
+    "inserted_at": "2025-07-19T02:30:00.000000+08:00",
+    "updated_at": "2025-07-19T02:31:00.000000+08:00",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "children": [
+          "1"
+        ],
+        "message": null
+      },
+      "1": {
+        "id": "1",
+        "parent": "root",
+        "children": [
+          "2"
+        ],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-07-19T02:30:00.000000+08:00",
+          "fragments": [
+            {
+              "type": "REQUEST",
+              "content": "Explain BM25 search ranking like I'm new to it."
+            }
+          ]
+        }
+      },
+      "2": {
+        "id": "2",
+        "parent": "1",
+        "children": [],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-07-19T02:30:40.000000+08:00",
+          "fragments": [
+            {
+              "type": "SEARCH",
+              "content": "",
+              "results": [
+                {
+                  "url": "https://example.com/bm25",
+                  "title": "BM25"
+                }
+              ]
+            },
+            {
+              "type": "RESPONSE",
+              "content": "BM25 scores how well a document matches your words. A word counts more when it is rare across all documents, more when it appears several times in this document (with diminishing returns), and less when the document is very long."
+            }
+          ]
+        }
+      }
+    }
+  }
+]

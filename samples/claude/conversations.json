@@ -1,0 +1,201 @@
+[
+  {
+    "uuid": "00000000-0000-4000-8000-000000000201",
+    "name": "Stronger resume bullets",
+    "summary": "",
+    "created_at": "2025-04-14T08:30:05.123456Z",
+    "updated_at": "2025-04-14T08:30:05.123456Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-000000000999"
+    },
+    "chat_messages": [
+      {
+        "uuid": "00000000-0000-4000-8000-000000000001",
+        "text": "",
+        "content": [
+          {
+            "type": "text",
+            "text": "Make this resume bullet stronger: 'Responsible for cleaning data for the sales team.'",
+            "start_timestamp": null,
+            "stop_timestamp": null,
+            "flags": null,
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2025-04-14T08:30:05.123456Z",
+        "updated_at": "2025-04-14T08:30:05.123456Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "00000000-0000-4000-8000-000000000002",
+        "text": "",
+        "content": [
+          {
+            "type": "text",
+            "text": "Lead with the result and a number: 'Cleaned and de-duplicated 40,000 sales records each month, cutting report preparation time from two days to three hours.' Use your real figures.",
+            "start_timestamp": null,
+            "stop_timestamp": null,
+            "flags": null,
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2025-04-14T08:30:25.123456Z",
+        "updated_at": "2025-04-14T08:30:25.123456Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000202",
+    "name": "Monthly budget spreadsheet",
+    "summary": "",
+    "created_at": "2025-05-01T19:45:00Z",
+    "updated_at": "2025-05-01T19:45:00Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-000000000999"
+    },
+    "chat_messages": [
+      {
+        "uuid": "00000000-0000-4000-8000-000000000003",
+        "text": "",
+        "content": [
+          {
+            "type": "text",
+            "text": "In Google Sheets, how do I total each spending category for the current month only?",
+            "start_timestamp": null,
+            "stop_timestamp": null,
+            "flags": null,
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2025-05-01T19:45:00Z",
+        "updated_at": "2025-05-01T19:45:00Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "00000000-0000-4000-8000-000000000004",
+        "text": "",
+        "content": [
+          {
+            "type": "token_budget"
+          },
+          {
+            "type": "text",
+            "text": "Use SUMIFS with a date range. With dates in column A, categories in B and amounts in C:",
+            "start_timestamp": null,
+            "stop_timestamp": null,
+            "flags": null,
+            "citations": []
+          },
+          {
+            "type": "tool_use",
+            "name": "repl",
+            "input": {
+              "code": "check_formula()"
+            }
+          },
+          {
+            "type": "tool_result",
+            "name": "repl",
+            "content": [
+              {
+                "type": "text",
+                "text": "ok"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "=SUMIFS(C:C, B:B, \"Groceries\", A:A, \">=\"&EOMONTH(TODAY(),-1)+1, A:A, \"<=\"&EOMONTH(TODAY(),0))\n\nPut the category names in a column and point the formula at that cell instead of \"Groceries\".",
+            "start_timestamp": null,
+            "stop_timestamp": null,
+            "flags": null,
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2025-05-01T19:45:30Z",
+        "updated_at": "2025-05-01T19:45:30Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "00000000-0000-4000-8000-000000000005",
+        "text": "Thanks, that worked for groceries and rent.",
+        "content": [],
+        "sender": "human",
+        "created_at": "2025-05-01T19:48:00Z",
+        "updated_at": "2025-05-01T19:48:00Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000203",
+    "name": "Packing list for Lisbon",
+    "summary": "",
+    "created_at": "2025-03-20T07:10:00Z",
+    "updated_at": "2025-03-20T07:10:00Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-000000000999"
+    },
+    "chat_messages": [
+      {
+        "uuid": "00000000-0000-4000-8000-000000000006",
+        "text": "",
+        "content": [
+          {
+            "type": "text",
+            "text": "Carry-on packing list for 3 days in Lisbon in late March?",
+            "start_timestamp": null,
+            "stop_timestamp": null,
+            "flags": null,
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2025-03-20T07:10:00Z",
+        "updated_at": "2025-03-20T07:10:00Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "00000000-0000-4000-8000-000000000007",
+        "text": "",
+        "content": [
+          {
+            "type": "text",
+            "text": "Light waterproof jacket, one warm layer, walking shoes with good grip for the cobbled hills, a compact umbrella, a European plug adapter (type F), and a small bag for market shopping.",
+            "start_timestamp": null,
+            "stop_timestamp": null,
+            "flags": null,
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2025-03-20T07:10:25Z",
+        "updated_at": "2025-03-20T07:10:25Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000204",
+    "name": "",
+    "summary": "",
+    "created_at": "2025-05-02T10:00:00Z",
+    "updated_at": "2025-05-02T10:00:00Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-000000000999"
+    },
+    "chat_messages": []
+  }
+]

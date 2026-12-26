@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+out/
+*.jsonl
+
+# Real chat exports must never be committed: only the made-up samples are tracked.
+conversations.json
+!samples/*/conversations.json

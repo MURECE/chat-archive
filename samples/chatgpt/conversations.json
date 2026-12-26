@@ -1,0 +1,501 @@
+[
+  {
+    "title": "Sourdough starter not rising",
+    "create_time": 1738605600.0,
+    "update_time": 1738833340.0,
+    "mapping": {
+      "client-created-root": {
+        "id": "client-created-root",
+        "message": null,
+        "parent": null,
+        "children": [
+          "s0"
+        ]
+      },
+      "s0": {
+        "id": "s0",
+        "message": {
+          "id": "s0",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738605600.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "client-created-root",
+        "children": [
+          "s1a",
+          "s1b"
+        ]
+      },
+      "s1a": {
+        "id": "s1a",
+        "message": {
+          "id": "s1a",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738605660.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "my starter is flat, help"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "s0",
+        "children": [
+          "s2a"
+        ]
+      },
+      "s2a": {
+        "id": "s2a",
+        "message": {
+          "id": "s2a",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738605680.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Could you tell me more about how you feed it?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "s1a",
+        "children": []
+      },
+      "s1b": {
+        "id": "s1b",
+        "message": {
+          "id": "s1b",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738605720.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "My sourdough starter is 6 days old and still isn't rising. I feed it 50 g whole wheat flour and 50 g water once a day. The kitchen is cold, about 17 C."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "s0",
+        "children": [
+          "s2b"
+        ]
+      },
+      "s2b": {
+        "id": "s2b",
+        "message": {
+          "id": "s2b",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738605730.0,
+          "update_time": null,
+          "content": {
+            "content_type": "thoughts",
+            "thoughts": [
+              {
+                "summary": "Consider temperature",
+                "content": "17 C slows the yeast..."
+              }
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "s1b",
+        "children": [
+          "s3b"
+        ]
+      },
+      "s3b": {
+        "id": "s3b",
+        "message": {
+          "id": "s3b",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738605750.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "At 17 C a young starter is slow, so this is normal. Three changes help most: keep it somewhere warmer (24 to 26 C, for example in the oven with only the light on), feed it twice a day, and discard all but 50 g before each feeding. Expect a clear rise within 3 to 5 days."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "s2b",
+        "children": [
+          "s4b"
+        ]
+      },
+      "s4b": {
+        "id": "s4b",
+        "message": {
+          "id": "s4b",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738833300.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Oven light trick worked, it doubled in 6 hours! When can I bake?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "s3b",
+        "children": [
+          "s4m"
+        ]
+      },
+      "s4m": {
+        "id": "s4m",
+        "message": {
+          "id": "s4m",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738833320.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Is learning to bake sourdough at home."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "bio",
+          "channel": null
+        },
+        "parent": "s4b",
+        "children": [
+          "s5b"
+        ]
+      },
+      "s5b": {
+        "id": "s5b",
+        "message": {
+          "id": "s5b",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1738833340.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Bake once it doubles reliably within 4 to 8 hours of feeding, two or three feedings in a row. Do the float test if you want a quick check: a spoonful that floats in water is ready."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "s4m",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "s5b",
+    "plugin_ids": null,
+    "conversation_id": "00000000-0000-4000-8000-000000000101",
+    "id": "00000000-0000-4000-8000-000000000101",
+    "is_archived": false
+  },
+  {
+    "title": "Remove duplicate rows from a CSV",
+    "create_time": 1741703400.0,
+    "update_time": 1741703460.0,
+    "mapping": {
+      "client-created-root": {
+        "id": "client-created-root",
+        "message": null,
+        "parent": null,
+        "children": [
+          "c1"
+        ]
+      },
+      "c1": {
+        "id": "c1",
+        "message": {
+          "id": "c1",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1741703400.0,
+          "update_time": null,
+          "content": {
+            "content_type": "multimodal_text",
+            "parts": [
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-sample01",
+                "width": 800,
+                "height": 300
+              },
+              "Here is a screenshot of my customers.csv. Some customers appear twice with different capitalisation in the email column. How do I remove the duplicate rows in Python?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "client-created-root",
+        "children": [
+          "c2"
+        ]
+      },
+      "c2": {
+        "id": "c2",
+        "message": {
+          "id": "c2",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1741703415.0,
+          "update_time": null,
+          "content": {
+            "content_type": "code",
+            "language": "python",
+            "text": "import pandas as pd\ndf = pd.read_csv('customers.csv')\nprint(len(df))"
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "python",
+          "channel": null
+        },
+        "parent": "c1",
+        "children": [
+          "c3"
+        ]
+      },
+      "c3": {
+        "id": "c3",
+        "message": {
+          "id": "c3",
+          "author": {
+            "role": "tool",
+            "name": "python",
+            "metadata": {}
+          },
+          "create_time": 1741703420.0,
+          "update_time": null,
+          "content": {
+            "content_type": "execution_output",
+            "text": "1204"
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "c2",
+        "children": [
+          "c4"
+        ]
+      },
+      "c4": {
+        "id": "c4",
+        "message": {
+          "id": "c4",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1741703460.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Normalise the email column first, then drop duplicates on it:\n\n```python\nimport pandas as pd\n\ndf = pd.read_csv('customers.csv')\ndf['email'] = df['email'].str.strip().str.lower()\ndf = df.drop_duplicates(subset='email', keep='first')\ndf.to_csv('customers_clean.csv', index=False)\n```\n\nkeep='first' keeps the earliest row for each customer."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "c3",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "c4",
+    "plugin_ids": null,
+    "conversation_id": "00000000-0000-4000-8000-000000000102",
+    "id": "00000000-0000-4000-8000-000000000102",
+    "is_archived": false
+  },
+  {
+    "title": "3 days in Lisbon",
+    "create_time": 1740945600.0,
+    "update_time": 1740945645.0,
+    "mapping": {
+      "client-created-root": {
+        "id": "client-created-root",
+        "message": null,
+        "parent": null,
+        "children": [
+          "l1"
+        ]
+      },
+      "l1": {
+        "id": "l1",
+        "message": {
+          "id": "l1",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1740945600.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Plan 3 days in Lisbon in late March for someone who likes food markets and walking, not museums."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "client-created-root",
+        "children": [
+          "l2"
+        ]
+      },
+      "l2": {
+        "id": "l2",
+        "message": {
+          "id": "l2",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1740945645.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Day 1: Alfama on foot, the Miradouro de Santa Luzia viewpoint, dinner in a small tasca. Day 2: Time Out Market for lunch, then walk the river to Belém and try the pastéis de nata. Day 3: day trip to Sintra by train from Rossio. Late March is mild, about 18 C, with some rain, so bring a light waterproof jacket and shoes with grip for the steep cobbled streets."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "l1",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "l2",
+    "plugin_ids": null,
+    "conversation_id": "00000000-0000-4000-8000-000000000103",
+    "id": "00000000-0000-4000-8000-000000000103",
+    "is_archived": false
+  }
+]
